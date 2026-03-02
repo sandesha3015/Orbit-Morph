@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.input_video {
+    display: none; 
+    position: absolute;
+    pointer-events: none;
+}
+
+.output_canvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+#info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 100;
+    pointer-events: none;
+}
+
+#info span {
+    color: #00ffff;
+    font-weight: bold;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+.input_video {
+    display: none;
+}
+.output_canvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+#info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #0ff;
+    font-family: monospace;
+    z-index: 10;
+    text-shadow: 0 0 8px #0ff;
+}
